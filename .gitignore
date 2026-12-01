@@ -1,4 +1,6 @@
 # Data files (raw NHANES datasets)
+dataset/
+data/
 train.csv
 test.csv
 *.xpt

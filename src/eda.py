@@ -22,7 +22,8 @@ import seaborn as sns
 # Paths
 # ---------------------------------------------------------------------------
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRAIN_CSV = os.path.join(BASE_DIR, "train.csv")
+DATA_DIR = os.path.join(BASE_DIR, "dataset") if os.path.isdir(os.path.join(BASE_DIR, "dataset")) else BASE_DIR
+TRAIN_CSV = os.path.join(DATA_DIR, "train.csv")
 FIG_DIR   = os.path.join(BASE_DIR, "outputs", "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 

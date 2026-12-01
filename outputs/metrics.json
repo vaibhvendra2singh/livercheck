@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-10-04T11:40:01.261506",
+  "timestamp": "2026-11-30T21:32:09.921228",
   "target": "fibrosis_8",
   "n_train_core": 4311,
   "n_train_extended": 2116,
@@ -141,7 +141,7 @@
       "n_test": 2665
     }
   },
-  "figure_dir": "/Users/vaibhvendra/Desktop/clg/aiml project/outputs/figures",
+  "figure_dir": "/Users/vaibhvendra/Desktop/clg/project/aiml project/outputs/figures",
   "shap_used": true,
   "xgb_used": true,
   "feat_labels": {

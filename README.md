@@ -94,10 +94,12 @@ Please keep these points in mind:
 ```
 .
 ├── start.sh                  # One-step startup script
-├── train.csv                 # NHANES 2017-2018 training data (ignored by git)
-├── test.csv                  # NHANES 2021-2023 test data (ignored by git)
+├── dataset/                  # NHANES survey datasets (train.csv, test.csv, raw .xpt files)
 ├── requirements.txt          # Python dependencies
 ├── README.md                 # Project documentation
+├── REPORT.md                 # Academic project report
+├── LIVERCHECK_MINI_PROJECT_REPORT.docx # Word document report
+├── Phase2_Evaluation_Report.md         # Agile sprint evaluation report
 ├── src/
 │   ├── eda.py                # Exploratory data analysis scripts
 │   └── train.py              # Model training and calibration pipeline

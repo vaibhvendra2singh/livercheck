@@ -72,8 +72,9 @@ warnings.filterwarnings("ignore")
 # 1. Paths
 # ============================================================
 BASE_DIR   = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRAIN_CSV  = os.path.join(BASE_DIR, "train.csv")
-TEST_CSV   = os.path.join(BASE_DIR, "test.csv")
+DATA_DIR   = os.path.join(BASE_DIR, "dataset") if os.path.isdir(os.path.join(BASE_DIR, "dataset")) else BASE_DIR
+TRAIN_CSV  = os.path.join(DATA_DIR, "train.csv")
+TEST_CSV   = os.path.join(DATA_DIR, "test.csv")
 OUT_DIR    = os.path.join(BASE_DIR, "outputs")
 FIG_DIR    = os.path.join(OUT_DIR, "figures")
 MODEL_DIR  = os.path.join(OUT_DIR, "models")

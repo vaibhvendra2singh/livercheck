@@ -55,4 +55,4 @@ echo " Press Ctrl+C to stop the server                  "
 echo "=================================================="
 
 # 4. Start the server
-exec uvicorn app.main:app --host 0.0.0.0 --port 8000
+exec python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
